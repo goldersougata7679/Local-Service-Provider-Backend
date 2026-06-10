@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 //@CrossOrigin
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = "https://local-service-provider-frontend.vercel.app")
 @RequestMapping("/auth")
 public class AuthController {
 
